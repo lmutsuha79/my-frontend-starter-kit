@@ -12,6 +12,11 @@ dist
 dist-ssr
 *.local
 
+# Environment files: ignore real ones, keep the documented example
+.env
+.env.*
+!.env.example
+
 # Personal learning notes (not part of the template)
 notes
 
