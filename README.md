@@ -19,7 +19,8 @@ Copy `.env.example` to `.env.local` if the project needs environment variables.
 | Command                | What it does                                         |
 | ---------------------- | ---------------------------------------------------- |
 | `npm run dev`          | Start the dev server with hot reload                 |
-| `npm run build`        | Type-check with `tsc`, then build for production     |
+| `npm run build`        | Build for production                                 |
+| `npm run typecheck`    | Check types with `tsc` (used by CI)                  |
 | `npm run preview`      | Serve the production build locally                   |
 | `npm run lint`         | Check the code with ESLint                           |
 | `npm run format`       | Rewrite files with Prettier                          |
