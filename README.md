@@ -35,7 +35,7 @@ Copy `.env.example` to `.env.local` if the project needs environment variables.
 - **husky + lint-staged**: staged files are linted and formatted on every commit
 - **Vitest + React Testing Library**, with one example test
 - **GitHub Actions**: lint, typecheck, test and build on every push and pull request
-- **Vercel**: a preview link on every pull request, and `main` deploys automatically
+- **Vercel**: a preview link on every pull request
 - A PR template, `.env.example` and `.nvmrc`
 
 ## Why I chose each tool
@@ -59,7 +59,7 @@ Vite only exposes variables that start with `VITE_` to browser code, and those e
 Click **Use this template** on GitHub. Only the files are copied, so each new project needs these steps:
 
 1. Run `nvm use` and `npm install`.
-2. Update `name` in `package.json` and the badge URL in this README.
+2. Update `name` in `package.json` (and in `package-lock.json`) and the badge URL in this README.
 3. Connect the repository to Vercel.
-4. Turn on branch protection for `main` and require the CI check to pass.
+4. Turn on branch protection for `main`: require a pull request and require the `check` CI job to pass. On the free plan this needs a public repository.
 5. Add any environment variables in `.env.local` and in the Vercel project settings.
